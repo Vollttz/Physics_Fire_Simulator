@@ -1,0 +1,27 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "PhysicsCalc",
+      "request": "launch",
+      "mainClass": "PhysicsCalc",
+      "projectName": "Stupid Physics Project_3a233d8"
+    },
+    {
+      "type": "java",
+      "name": "PhysicsFrame",
+      "request": "launch",
+      "mainClass": "PhysicsFrame",
+      "projectName": "Stupid Physics Project_3a233d8"
+    },
+    {
+      "type": "jdk",
+      "request": "launch",
+      "name": "Launch Java App"
+    }
+  ]
+}
